@@ -27,5 +27,7 @@ The config file can be reloaded without restarting the server by issuing the `/h
 | 1.14 | 1.2.1 |
 | 1.13.2 | 1.0.0 thru 1.2.0 |
 
+You can find all past releases at [https://github.com/AnomalyTea/Horse-Inspector/releases](https://github.com/AnomalyTea/Horse-Inspector/releases)
+
 ## Support
 For bug reports, feature suggestions, etc, please [open an issue](https://github.com/AnomalyTea/Horse-Inspector/issues) on GitHub.
